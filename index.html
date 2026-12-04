@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Intelligence & Analytics Portfolio</title>
+<style>
+:root{--navy:#12263a;--blue:#2563eb;--gray:#f4f6f8;--text:#1f2937;}
+*{box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);margin:0;line-height:1.55;}
+header{background:var(--navy);color:#fff;padding:56px 24px;text-align:center;}
+header h1{margin:0 0 10px;font-size:2.1rem;}
+header p{max-width:760px;margin:0 auto 18px;}
+.badges span{display:inline-block;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:20px;margin:4px;font-size:.85rem;}
+section{max-width:1000px;margin:auto;padding:40px 24px;}
+h2{color:var(--navy);border-bottom:3px solid var(--blue);padding-bottom:8px;}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:22px;margin:18px 0;box-shadow:0 2px 6px rgba(0,0,0,.05);}
+.card h3{margin-top:0;color:var(--navy);}
+.tag{display:inline-block;background:var(--gray);border-radius:6px;padding:4px 8px;font-size:.8rem;margin:2px;}
+ul{padding-left:20px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;}
+.kpi{background:var(--gray);border-left:5px solid var(--blue);padding:14px;border-radius:6px;}
+footer{background:var(--navy);color:#fff;text-align:center;padding:24px;}
+a{color:var(--blue);}
+</style>
+</head>
+<body>
+<header>
+<h1>Business Intelligence &amp; Analytics Portfolio</h1>
+<p>Business analytics professional with experience in SQL reporting, dashboard development, KPI scorecards, inventory and sales analytics, and stakeholder-focused decision support.</p>
+<div class="badges">
+<span>SQL</span><span>Power BI</span><span>Tableau</span><span>Data Modeling</span><span>KPI Reporting</span><span>Operations Analytics</span><span>Stakeholder Communication</span>
+</div>
+</header>
+
+<section>
+<h2>Featured Projects</h2>
+
+<div class="card">
+<h3>1. Retail Sales &amp; Inventory Performance Dashboard</h3>
+<p><strong>Business question:</strong> Which products, regions, and customer segments are driving profitable growth, and where is inventory creating stockout or excess-stock risk?</p>
+<p><strong>Approach:</strong> Built a SQL-based data model from orders, products, customers, regions, and inventory tables. Cleaned and standardized product, date, and geography fields; calculated revenue, margin, sell-through, inventory turnover, and stockout-risk KPIs; developed an interactive Power BI dashboard for sales and inventory leaders.</p>
+<div class="grid">
+<div class="kpi"><strong>Revenue growth</strong><br>Year-over-year and month-over-month trend by region and product category</div>
+<div class="kpi"><strong>Margin performance</strong><br>Gross margin by product, customer segment, and sales channel</div>
+<div class="kpi"><strong>Inventory health</strong><br>Sell-through rate, turnover, aging inventory, and stockout risk</div>
+</div>
+<p><strong>Key insights:</strong> Identified high-revenue categories with declining margins, highlighted regions where sales growth outpaced inventory availability, and flagged slow-moving SKUs for promotional or clearance action.</p>
+<p><strong>Recommendation:</strong> Reallocate inventory toward high-demand, high-margin regions; review pricing and supplier terms for low-margin categories; establish weekly stockout-risk monitoring.</p>
+<p><strong>Tools:</strong> <span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data Modeling</span><span class="tag">Excel</span></p>
+</div>
+
+<div class="card">
+<h3>2. Contact-Centre Operations KPI Scorecard</h3>
+<p><strong>Business question:</strong> How can operations leaders improve service levels, quality, and workforce efficiency across outsourced contact-centre teams?</p>
+<p><strong>Approach:</strong> Consolidated call, agent, quality, and service-level data into a standardized reporting model. Designed KPI definitions with operations stakeholders and built a dashboard comparing performance by vendor, team, queue, and time period.</p>
+<div class="grid">
+<div class="kpi"><strong>Service level</strong><br>Calls answered within target and average speed of answer</div>
+<div class="kpi"><strong>Quality</strong><br>Quality-assurance scores, repeat-contact rate, and escalation trends</div>
+<div class="kpi"><strong>Efficiency</strong><br>Handle time, occupancy, adherence, and volume per agent</div>
+</div>
+<p><strong>Key insights:</strong> Identified teams with strong volume handling but weaker quality scores, exposed recurring service-level dips during specific intervals, and connected repeat contacts to specific issue categories.</p>
+<p><strong>Recommendation:</strong> Adjust staffing for peak intervals, target coaching for low-quality teams, and monitor root-cause categories contributing to repeat contacts.</p>
+<p><strong>Tools:</strong> <span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">KPI Scorecards</span><span class="tag">Operations Reporting</span></p>
+</div>
+
+<div class="card">
+<h3>3. Sales Territory &amp; Customer Performance Analysis</h3>
+<p><strong>Business question:</strong> Which territories and customer groups offer the strongest growth opportunity, and how should sales resources be prioritized?</p>
+<p><strong>Approach:</strong> Analyzed historical sales, customer accounts, territory assignments, product mix, and pipeline indicators. Used SQL for segmentation and trend analysis, then built a Tableau dashboard to compare territory performance and identify underpenetrated opportunities.</p>
+<div class="grid">
+<div class="kpi"><strong>Territory growth</strong><br>Revenue trend, account growth, and product-mix changes</div>
+<div class="kpi"><strong>Customer segmentation</strong><br>High-value, growth, at-risk, and underpenetrated accounts</div>
+<div class="kpi"><strong>Resource alignment</strong><br>Territory workload versus revenue opportunity</div>
+</div>
+<p><strong>Key insights:</strong> Identified territories with strong account growth but low average revenue per account, highlighted high-value customers with declining purchase frequency, and revealed product categories with expansion potential.</p>
+<p><strong>Recommendation:</strong> Prioritize retention outreach for at-risk key accounts, align territory coverage with growth opportunity, and create targeted cross-sell plans for underpenetrated segments.</p>
+<p><strong>Tools:</strong> <span class="tag">SQL</span><span class="tag">Tableau</span><span class="tag">Sales Analytics</span><span class="tag">Forecasting</span><span class="tag">Segmentation</span></p>
+</div>
+</section>
+
+<section>
+<h2>Analytics Approach</h2>
+<div class="card">
+<ul>
+<li><strong>Start with the business decision:</strong> Define the stakeholder, decision, and KPI before building reports.</li>
+<li><strong>Build reliable data foundations:</strong> Validate source data, document transformations, and create reusable SQL logic.</li>
+<li><strong>Design for clarity:</strong> Use focused dashboards, consistent KPI definitions, and drilldowns only where they support action.</li>
+<li><strong>Communicate impact:</strong> Translate analysis into concise insights, risks, and recommendations.</li>
+</ul>
+</div>
+</section>
+
+<footer>
+<p>Business Intelligence | Data Analytics | Operations Reporting</p>
+</footer>
+</body>
+</html>
