@@ -1,5 +1,4 @@
 -- Portfolio SQL Examples: Chintan Rajesh Lodaya
--- These queries demonstrate reporting, KPI development, data quality, and operational analysis.
 
 -- 1. Monthly operational KPI performance
 SELECT
